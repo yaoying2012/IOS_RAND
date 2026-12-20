@@ -1,0 +1,326 @@
+\documentclass[journal]{IEEEtran}
+\usepackage[usenames]{color}
+\usepackage{epsfig}
+\usepackage{graphics}
+\usepackage{caption}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{multirow}
+\usepackage{cite}
+\usepackage{array}
+\usepackage{url}
+\usepackage{lineno}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{tikz}
+\usepackage{hhline}
+\usepackage{mathtools}
+\usepackage{xcolor}
+\usepackage[letterpaper,includehead]{geometry}
+\geometry{verbose,tmargin=0.55in,bmargin=1.0in,lmargin=0.65in,rmargin=0.65in,headheight=48pt,headsep=14pt}
+
+% 中文支持（需使用XeLaTeX编译）
+\usepackage{xeCJK}
+
+% 思源字体（Noto CJK SC），与模板一致
+\setCJKmainfont{Noto Serif CJK SC}         % 正文：思源宋体
+\setCJKsansfont{Noto Sans CJK SC}          % 无衬线：思源黑体
+\setCJKmonofont{Noto Sans Mono CJK SC}     % 等宽字体
+
+% 代码等宽字体：JetBrains Mono（模板未作要求；TeX Live 自带该 OTF 字体包）
+\setmonofont{JetBrainsMono-Regular.otf}[
+	BoldFont=JetBrainsMono-Bold.otf,
+	ItalicFont=JetBrainsMono-Italic.otf,
+	BoldItalicFont=JetBrainsMono-BoldItalic.otf]
+
+\renewcommand{\abstractname}{\textcolor{violet}{\textbf{ABSTRACT / 摘要}} }
+ \newcommand{\flogo}{\includegraphics[height=40pt]{LOGO1.png}
+ }
+
+\pagenumbering{gobble}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\flogo}
+\rhead{\includegraphics[height=40pt]{LOGO2.png} \thepage}
+\pagestyle{fancyplain}
+
+	\makeatletter
+\ifCLASSOPTIONjournal
+\def\abstract{\@IEEEtweakunitybaselinestretch{1.15}
+	\@IEEEabskeysecsize\noindent\abstractname---\relax
+	\fi\@IEEEgobbleleadPARNLSP}
+\makeatother
+
+% 支持表格枚举
+\usepackage{enumitem}
+\usepackage{stfloats}
+% 代码框：Swift 语法着色（配色取自模板紫色系）
+\usepackage{listings}
+\definecolor{codebg}{RGB}{247,244,252}
+\definecolor{codeframe}{RGB}{123,97,168}
+\definecolor{codekw}{RGB}{126,49,150}
+\definecolor{codetype}{RGB}{20,102,160}
+\definecolor{codestr}{RGB}{176,70,36}
+\definecolor{codecom}{RGB}{105,112,122}
+\lstdefinelanguage{Swift}{
+	morekeywords={func, let, var, if, else, return, for, in, where, guard, switch, case, default, import, struct, class, enum},
+	morekeywords=[2]{Double, String, Int, Bool, UInt64},
+	sensitive=true,
+	morecomment=[l]{//},
+	morestring=[b]",
+}
+\lstset{
+	language=Swift,
+	basicstyle=\ttfamily\scriptsize,
+	keywordstyle=\color{codekw}\bfseries,
+	keywordstyle=[2]\color{codetype}\bfseries,
+	commentstyle=\color{codecom}\itshape,
+	stringstyle=\color{codestr},
+	backgroundcolor=\color{codebg},
+	frame=single, rulecolor=\color{codeframe}, framerule=0.5pt,
+	framesep=3pt, xleftmargin=3pt, xrightmargin=1pt,
+	columns=fullflexible, keepspaces=true, showstringspaces=false,
+	aboveskip=5pt, belowskip=5pt,
+}
+
+\begin{document}
+
+	\title{\vspace*{0.5cm}\textcolor{violet}{末位 1 与 9 的失踪：iOS 计算器 \texttt{rand()} 显示层的隐藏规则}
+	\vspace*{0.5cm}
+	}
+
+	\author{\textbf{Ying$^{*}$}\\
+		\vspace*{0.1cm}
+
+		本研究获 Apple Inc. 资助 \$0 \\
+		\vspace*{0.2cm}
+		\small
+		通讯作者：Ying（站内联系）\\
+		\vspace*{0.1cm}
+		本文包含补充材料
+		\normalsize
+	}
+
+	\twocolumn[
+	\begin{@twocolumnfalse}
+	\let\newpage\relax\maketitle\thispagestyle{fancy}
+		\begin{abstract}
+		目的：iOS 18 计算器（科学模式）的 \texttt{rand()} 声称返回 $[0,1)$ 上的均匀浮点数。本文考察其十进制显示的\textbf{末位数字}是否同样均匀。
+
+		方法：在 iPhone 13 的 iOS 18 计算器科学模式中逐次点击 \texttt{rand()}，通过计算器的复制按键将屏幕显示值原样记录为 147 个复制按键真值（2026-08-12 至 08-16），另以 1054 个录屏 OCR 样本作辅助；使用 Wilson 95\% 置信区间、$z$ 检验、$\chi^2$ 拟合优度检验与按显示位数分层分析，并以 80 万--200 万次模拟检验模型 J 及备选显示假设。
+
+		结果：对 147 个真实 \texttt{rand()} 输出进行统计，末位为 1 或 9 的比例仅为 \textbf{10.2\%}（95\% CI 6.3\%--16.2\%），显著低于均匀假设的 22.2\%（$p=0.0005$）；末位 0 在所有样本中均从未出现。按照显示位数分层后，8 位小数显示时抑制最极端：末位 1 出现 0 次（95\% UCL 3.2\%），末位 9 仅 4.3\%；而 7 位小数显示时末位接近均匀（$P(1\mid 9)=19.0\%$）。由此可推测，偏置源自显示层而非随机数本身，故本文提出模型 J 模拟其显示算法。
+
+		局限及范围：本文仅针对同一台 iPhone 13 上的 iOS 18 计算器进行研究，且数据采集的时间集中，没有分布式采集数据，样本量有限，可能影响结论的外推。
+
+		安全须知：在进行本项研究的数据收集过程中，有较大的安全风险：Ying 可能由于操作太过枯燥而分心去神游，导致按键复制速度过慢或严重影响心情，但仍能保证数据结果真实性和准确性；伦理方面，本研究只记录作者自有设备上的计算器输出，不涉及人类被试与隐私数据；在排版过程中，与 AI 合作时发生了较大的误解事件，使得作者的心情受到了较大影响。
+		\\
+		\\
+\noindent
+\textcolor{violet}{\textbf{INDEX TERMS / 关键词}}  随机数生成；黑盒逆向；末位分布；iOS 计算器。\\
+\\
+\textcolor{violet}{\textbf{IMPACT STATEMENT / 影响声明}} 声称均匀的 \texttt{rand()}，其十进制显示层却悄悄禁止了末位数字 1 与 9 的出现。
+\vspace{0.5cm}
+
+	\end{abstract}
+\end{@twocolumnfalse}
+]
+
+\IEEEpeerreviewmaketitle
+
+% 图 1 为双栏宽图（figure*）。摘要加长后第 1 页剩余高度放不下该图，
+% 故用 [!t] 让它落在第 2 页顶部（[!b] 会跑到第 2 页页底），正文顺排在图下方。
+% 声明位置放在 \maketitle 之后、正文最前面：双栏浮动体只能落在「声明所在页或之后」的页面。
+% 交叉引用 \ref{fig:lastdigit} 仍在 RESULTS 正文中，编号不受声明位置影响。
+% 切勿用 tikzpicture overlay 强行"贴"到页底——overlay 不占版面高度，图会直接压在正文上。
+\begin{figure*}[!t]
+	\centering
+	\includegraphics[width=0.82\textwidth]{./fig1.pdf}
+	\caption{末位数字分布。(a) 全体复制按键真值（$n=147$）末位频数：0 从未出现（频数为 0，无柱），1 与 9 明显凹陷；虚线为均匀 $1$--$9$ 假设下的期望频数 $147/9=16.3$。(b) 按显示位数分层的末位 1/9 比例：观测（95\% Wilson CI）显著低于均匀假设（22.2\%），8 位显示时抑制最极端；模型 J（第 \ref{sec:model} 节）的预测与观测吻合。}
+	\label{fig:lastdigit}
+\end{figure*}
+
+\section{INTRODUCTION / 引言}
+
+那是一个乌云密布的午后。吃完午饭，我在区图书馆门口犹豫是走路还是骑车去：走路能顺便锻炼身体，骑车能省下学习时间。正要扫码，我看见路边一片树叶——不如让风替我抛一次硬币：正面着地就走，背面就骑。结果风把树叶吹走了，再也没有吹回来。
+
+大自然不肯替我作决定，我只好求助科技。我退出扫车软件，点开计算器，发现科学模式里有一个专门生成随机数的函数 \texttt{rand()}。我决定用它的末位数字定奇偶：奇数骑车，偶数走路。第一下按出来的是奇数。我原以为奇偶各有一半的概率，可到了图书馆坐下，心里还在琢磨：真的是这样吗？于是我又按了几次，越按越觉得末位大多是奇数；我抽出草稿纸，用数“正”字的方法统计了二十几个数字，奇数明显超过一半，换几组再数还是如此。虽然浪费了一个下午，我却越想越觉得这件事值得追下去。
+
+当天晚上回家，我在电脑前又记了一百多个数字，这一次奇数和偶数几乎一样多。问题出在白天的记录方式：我总是在奇数连续出现好几次之后才停止记录——这个停止规则本身就会滤出一个“奇数偏多”的假象。这是一次代价不大的教训：中途看到结果就收手，数据就会骗人。白天的记录后来被全部丢弃，不计入本文任何统计。正式采样时，我把规则固定下来：连续随机点按，不因看到的数值决定是否继续，用计算器的复制按键把每次显示的值原样复制下来，最终得到本文的 147 个复制按键真值。
+
+统计这 147 个真值的末位数字，事情比“奇偶是否各半”奇怪得多。
+
+根据对 iOS 18 计算器（科学模式）的观察，\texttt{rand()} 每次点击返回一个 $[0,1)$ 的十进制数。直觉上，若底层随机数在二进制意义下均匀，其十进制显示末位数字也应近似均匀（各约占 10\%）。然而初步观察表明：\textbf{末位 0 从未出现，末位 1 与 9 明显少见}。这一现象若成立，意味着声称的“均匀随机数”在十进制显示层面并非均匀。
+
+经过大量核查，除了官方发表的文档以及社区对随机数的学习帖子以外，并没有对该版本的随机数进行过系统性研究。本论文具有极强的开创性和先导性。
+
+本文旨在真实采集的数据中分析并推测十进制下显示的规则，主要贡献有三：给出一套 147 个复制按键真值的末位分布证据；提出并检验显示层的回退模型 J；给出可跨版本、跨平台复核的判别统计量。
+
+本文其余部分组织如下：第~II~节先给出三条观测事实（O1--O3），并在第~\ref{sec:model} 节提出模型 J、逐一排除均匀 1--9、最短往返表示与 \texttt{\%.8g} 原版这三种更简单的备选解释；第~III~节讨论研究局限、跨版本与跨平台的可检验预测以及对日常使用的启示；第~IV~节总结全文；第~\ref{sec:meth} 节说明材料与方法。
+\section{RESULTS / 结果}
+
+本文的主要观察事实归纳如下（全部基于复制按键真值 $n=147$，见第 \ref{sec:meth} 节）：
+
+\begin{enumerate}[label=\textbf{O\arabic*.}, leftmargin=*]
+  \item \textbf{（末位 1/9 被抑制）} 末位为 1 或 9 的比例 10.2\%（95\% CI 6.3\%--16.2\%）。均匀假设（末位 1--9 等概率）应约为 22.2\%（$2/9$），单比例 $z$ 检验 $z=-3.50$，$p=0.0005$\footnote{看到 $p=0.0005$，作者的第一反应是“是不是算错了”。复核完 147 个真值和全部代码后，才意识到这可能是本刊创刊以来由真实数据算出的最小 $p$ 值之一。数据与代码见仓库（Ying, 2026）。}。
+    \begin{enumerate}[label=\textbf{O1\alph*.}, leftmargin=*]
+      \item \textbf{（8 位显示时最极端）} 8 位小数显示的样本（$n=93$）中，末位 1 出现 0 次（95\% 置信上限 3.2\%），末位 9 仅 4.3\%。显示层对 1 完全驱逐、对 9 驱逐大半。
+      \item \textbf{（7 位显示时正常）} 7 位小数显示的样本（$n=42$）中 $P(1\mid 9)=19.0\%$，接近均匀的 22.2\%。
+    \end{enumerate}
+  \item \textbf{（末位 0 从未出现）} 147 个真值与 1054 个录屏 OCR 样本中，末位 0 均未出现（尾零被抹）。
+  \item \textbf{（奇偶比例）} 整体奇数占比 49.0\%（CI 41.0\%--57.0\%），未显著偏离 50\%；8 位显示时偏偶（43.0\%），7 位显示时偏奇（61.9\%）。
+\end{enumerate}
+
+由于尾零被抹（O2），末位只可能取 $1$--$9$；本文所称“均匀假设”即末位在 $1$--$9$ 上等概率，故 $P(1\text{ 或 }9)=2/9\approx 22.2\%$、奇数占比 $5/9\approx 55.6\%$。
+
+图~\ref{fig:lastdigit} 展示了末位分布与分层 $P(1\mid 9)$ 对比。表~\ref{tab:lastdigit} 汇总了观测与各模型预测的对照。
+
+
+\subsection{模型 J 与备选假设的排除}
+\label{sec:model}
+
+上一节只说明末位 1 与 9 很少出现，还没有说明显示层究竟做了什么。一个自然的猜测是：数字本来按 8 位有效数字显示，但遇到末位是 1 或 9 时，显示层会悄悄少显示一位。把这一猜测按苹果 Swift 文档（Apple Inc., n.d.）的写法写成可模拟的规则，即模型 J：
+\begin{lstlisting}
+func display(_ x: Double) -> String {
+    let s = String(format: "%.8g", x)  // 8 sig. digits
+    let d = lastDigit(s)
+    if d == 1 { return String(format: "%.7g", x) }
+    if d == 9, Double.random(in: 0..<1) < 0.8 {
+        return String(format: "%.7g", x)
+    }
+    return s
+}
+\end{lstlisting}
+其中 \texttt{String(format:)} 是 Foundation 对 C 语言 \texttt{printf} 的封装：\texttt{"\%.8g"}、\texttt{"\%.7g"} 分别表示保留 8 位 / 7 位有效数字、四舍五入并抹去尾零（有别于 Swift 原生 \texttt{Double.description} 的最短往返表示）；\texttt{lastDigit(s)} 先截去可能出现的指数部分（如 \texttt{1.23e-05}），再取尾数末位数字。回退只做一次，改显后不再检查新的末位。系数 $0.8$ 是拟合值（取自真值，并非独立测得）：取 $0.8$ 时，模型预测的整体与 8 位小数子集两个比例同时落在观测的 95\% 置信区间内。
+
+用与 Swift \texttt{Double.random(in:)} 同款的 53 位均匀网格生成 80 万个随机数，按模型 J 显示后统计：整体 $P(1\mid 9)=8.2\%$、8 位小数子集 3.4\%，分别落在对应观测值 10.2\%（95\% CI 6.3\%--16.2\%）与 4.3\%（95\% CI 1.7\%--10.5\%）的置信区间内。模型 J 的显示位数分布也与真值接近：8 位小数占 67\%（真值 $93/147\approx 63\%$）、7 位占 23\%（真值 29\%）；7 位小数子集的 $P(1\mid 9)$ 预测为 22.2\%，与观测 19.0\% 一致。
+
+反过来，如果不用该拟合的模型，能否同样解释观测？下面三种更简单的候选规则都有明确预测，但都与观测对不上：
+\begin{itemize}
+	\item \textbf{均匀 1--9（零假设）}：若末位在 $1$--$9$ 上等概率，$P(1\mid 9)$ 应为 $2/9\approx 22.2\%$；观测仅 10.2\%（$p=0.0005$）。
+	\item \textbf{最短往返表示}：只印出能唯一还原该浮点数的最短十进制串（Python 的 \texttt{repr} 即属此类；IEEE, 2019; user2357112, 2020）。模拟预测 $P(1\mid 9)\approx 16.9\%$；与观测的差异也达到显著（$p=0.030$）。
+	\item \textbf{\texttt{\%.8g} 原版（不做回退）}：8 位小数子集的末位同样近似均匀，$P(1\mid 9)$ 应约 22.2\%；而 8 位小数观测仅 4.3\%（$n=93$，其中末位 1 一次也没出现）。
+\end{itemize}
+
+\begin{table}[!t]
+	\begin{center}
+		\small
+		\resizebox{1\columnwidth}{!}{
+			\begin{tabular}{ l c c c c }
+				\multicolumn{5}{c}{\textsc{末位数字分布（复制按键真值 $n=147$）}} \\
+				\hhline{=====}
+				指标 & 观测 & 均匀假设 & 最短表示 & 模型 J \\
+				\hline
+				末位 1 或 9 & \textbf{10.2\%} & 22.2\% & 16.9\% & 8.2\% \\
+				末位 0 & \textbf{0} & 0 & 0 & 0 \\
+				整体奇数 & 49.0\% & 55.6\% & 53.8\% & 47.5\% \\
+				8 位小数末位 1 & \textbf{0} ($n=93$) & 11.1\% & --- & 0.4\% \\
+				8 位小数末位 9 & 4.3\% & 11.1\% & --- & 3.1\% \\
+				\hhline{=====}
+			\end{tabular}
+		}
+	\end{center}
+	\caption{末位 1/9 被显示层抑制，8 位小数显示时尤为显著。注：本文“8 位/7 位”指显示字符串的小数点后位数（如 \texttt{0.43773448} 为 8 位小数）。表中“均匀假设”按末位 $1$--$9$ 等概率（尾零被抹），故末位 0 为 0；若按保留尾零的 $0$--$9$ 均匀，末位 0 应为 10\%。8 位子集 $n=93$ 中末位 1 出现 0 次（95\% 置信上限 3.2\%）。}
+	\label{tab:lastdigit}
+\end{table}
+
+\section{DISCUSSION / 讨论}
+
+本文的观测与结论存在以下局限。
+
+其一，样本来自单一设备、单一系统版本与集中时间段（$n=147$），其中 8 位小数子集 $n=93$、7 位小数子集 $n=42$，分层后置信区间较宽；末位 1 出现 0 次只能给出 95\% 上限 3.2\%，不能断言其概率恰为 0。
+
+其二，录屏 OCR 样本存在对右缘末位的确定性误读，故未用于主统计，仅作定性佐证。
+
+其三，模型 J 的回退系数 $0.8$ 由同一份真值拟合，存在过拟合风险，预测落在观测置信区间内只说明“与数据相容”，不能证明真实实现；备选“最短往返表示”的检验 $p=0.030$，功效有限，仍需更大样本复核。
+
+其四，结论的适用范围仅限于 iOS 18 计算器科学模式的显示层统计特征，不宜外推到随机数底层的质量或其他平台；未来需跨设备、跨版本、跨时段采样并做盲化采集（见下文研究展望），以检验上述机制的稳健性。
+
+\subsection{研究展望}
+
+本文的机制结论基于单一环境——iOS 18 计算器（2026-08，53 位网格 + 8 位有效数字显示 + 末位 1/9 回退）。显示层规则属特定软件版本的实现细节，其跨版本、跨平台稳定性值得系统检验。
+
+\subsubsection{跨 iOS 版本的差异}
+iOS 历次大版本的显示引擎（有效数字位数、宽度自适应算法、科学计数法触发阈值）与底层随机源 \texttt{Double.random} 相互独立地演进。因此可预期：
+\begin{itemize}
+	\item \textbf{底层随机源大概率跨版本稳定}——53 位均匀网格仅影响末位分布的一阶结构，不随 UI 改动；
+	\item \textbf{显示层规则可能随版本位移}——若 1/9 回退是 UI 实现副作用，则升级后 $P(1\mid 9)$ 抑制可能消失、转移至其他数字、或改变回退概率（系数 $0.8$）。
+\end{itemize}
+
+这使“末位分布”可充当\textbf{显示引擎的版本指纹}：无需逆向二进制，仅用本文的判别统计量（$P(1\mid 9)$、$P(0)$）对每个 iOS 版本采样约数百个即可区分两套显示规则。收集各版本真值的过程可直接复用现有复制按键与录屏流水线。
+
+\subsubsection{跨品牌/平台计算器的差异}
+不同厂商计算器采取截然不同的显示策略，末位分布可作为黑盒判别器：
+\begin{itemize}
+	\item \textbf{固定有效数字且抹尾零}（如部分科学计算器，10--12 位）：末位应近似均匀于 $\{1,\dots,9\}$，$P(1\mid 9)\approx 22.2\%$，无 1/9 抑制；
+	\item \textbf{最短往返表示}（IEEE, 2019；如 Python/JavaScript 解析器）：$P(1\mid 9)\approx 16.9\%$，介于均匀与 iOS 之间；
+	\item \textbf{固定小数位保留尾零}（部分 GUI 计算器 / 旧应用）：末位含 $0$，$P(0)>0$，立即暴露其未抹尾零。
+\end{itemize}
+
+上述三类预测来自本文的末位分布模型与模拟，可直接用各平台 $\sim$150--300 个采样验证。
+
+\subsubsection{方法论推广}
+本文的“三统计量判别”（奇数占比、$P(0)$、$P(1\mid 9)$）+ 分层位数分析不限于 iOS：对任意“声称均匀”的随机接口，若其实十进制显示由某显示层转换，该框架均可识别显示偏置并判别机制族。这为“黑盒审计伪随机界面的显示真实性”提供了低成本的统计工具。
+
+\subsection{对日常使用的启示}
+
+本文对于 iOS 用户最直接的提醒是：\textbf{计算器随机数结果末尾分布“假设均匀”不等于真的均匀。}
+
+把计算器 \texttt{rand()} 的末位数字当作抽签工具（如用末位 $1$--$9$ 抽号），实际分布会系统性偏向某些结果：末位 1 与 9 合计仅 10.2\%（应为 22.2\%），8 位小数显示时末位 1 一次也不会出现，7 位与 8 位子集的奇数占比也分别倒向 61.9\% 与 43.0\%。
+
+因此，请不要用计算器显示的末位数字充当均匀随机数、用它来决定生活中的事情；需要随机决策时，应改用专门的随机数工具。若在乎随机结果公平性，请务必先对其输出做一次抽样检验。
+
+\section{CONCLUSION / 结论}
+
+基于 147 个复制按键真值，iOS 18 计算器 \texttt{rand()} 的十进制显示存在显著偏置：末位为 1 或 9 的比例仅 10.2\%（95\% CI 6.3\%--16.2\%），显著低于均匀假设的 22.2\%（$p=0.0005$）；末位 0 在 147 个真值与 1054 个录屏样本中均从未出现。分层后，8 位小数显示时抑制最极端——末位 1 出现 0 次（95\% 置信上限 3.2\%），末位 9 仅 4.3\%；7 位小数显示时末位接近均匀（$P(1\mid 9)=19.0\%$）。
+
+在排除均匀 1--9、最短往返表示与 \texttt{\%.8g} 原版等备选解释后，本文提出模型 J，可同时复现整体与分层的末位分布。可见偏向性源自显示层的规则，而非二进制下随机数本身。
+
+\section{MATERIALS AND METHODS / 材料与方法}
+\label{sec:meth}
+
+\subsection{研究类型与对象}
+本研究类型为\textbf{观察记录}与\textbf{统计建模及仿真}相结合。研究对象为 iOS 18 计算器（科学模式）十进制显示的\textbf{末位数字}分布；观测载体为同一台 iPhone 13（iOS 18，2026-08 系统版本）上的计算器应用。本文要解决的问题是：\texttt{rand()} 显示的末位数字 1 与 9 是否被系统性抑制，以及该偏置来自随机数本身还是显示层。
+
+\subsection{样本、来源与采集流程}
+\textbf{主样本（复制按键真值）}：$N=147$，于 2026-08-12 至 2026-08-16 分三批采集（首批 74 个，后两批追加 75 个，剔除 2 个重复值）。采集规则：每次点击一次 \texttt{rand()}，用计算器界面的复制按键将屏幕显示值原样复制出来\mbox{（保留原始显示位数，不四舍五入、不补零）}，不作筛选，仅剔除重复。记录方式还有一段小插曲：作者起初试图手抄，抄了一两个显示值便发现速度实在跟不上，当即改用复制按键；那一两个手抄值从未进入本项目，已全部作废。这大概是本文最果断的一次方法学改进，也意味着全部 147 个真值均来自复制按键，不含手抄转录误差。\textbf{辅助样本（录屏 OCR）}：$N=1054$，来自 2026-08-06 与 2026-08-12 两段连续点击录屏（分别得 355 个与 699 个），经抽帧、去重与 macOS Vision 识别得到；因 OCR 对数字右缘末位存在确定性误读，仅用于佐证定性结论，不进入主统计。完整采集细节见仓库（Ying, 2026）。
+
+\subsection{变量、指标与统计口径}
+\textbf{变量}：显示字符串抹去尾零后的末位数字（取值 $1$--$9$，并单独统计末位 0 是否出现）；显示位数（小数点后位数，主要分层为 8 位与 7 位；另有 6、9、10 位小数共 12 个，仅计入整体统计）。\textbf{指标}：末位为 1 或 9 的比例 $P(1\mid 9)$、末位 0 比例 $P(0)$、整体奇数占比，以及各分层子集的 $P(1\mid 9)$。\textbf{计算与标注方式}：由显示字符串直接读取末位；比例给出 Wilson 95\% 置信区间；单比例检验用单样本 $z$ 检验（正态近似，双侧 $\alpha=0.05$）；均匀性用 $\chi^2$ 拟合优度检验；“0 次事件”的 95\% 置信上限按 $3/n$ 经验法则估计。
+
+\subsection{模拟、阈值与复现}
+以 Python Mersenne Twister 生成 53 位均匀网格 $m/2^{53}$（Swift \texttt{Double.random(in:)} 风格），对模型 J 模拟 80 万个、对各备选显示假设各模拟 200 万个样本。关键阈值设定：显著性水平 $\alpha=0.05$；零事件上限 $3/n$；位数分层按小数点后 8 位与 7 位切分；模型 J 的回退概率系数 $0.8$ 由真值拟合（非独立测得）。复现要点：采集 $\rightarrow$ 统计检验 $\rightarrow$ 模拟对照 $\rightarrow$ 机制建模；数据与代码公开托管于 GitHub 仓库（Ying, 2026），主要文件为 \texttt{ground\_truth.txt}、\texttt{samples.txt}、\texttt{ocr\_audit.txt} 及各分析 / 模拟脚本（\texttt{analyze\_ground\_truth.py}、\texttt{simulate\_modelJ.py}、\texttt{video\_to\_samples.py}、\texttt{make\_fig1.py}），目录结构见其 \texttt{README.md}。
+
+\section*{SUPPLEMENTARY MATERIAL / 补充材料}
+\begingroup\raggedright\setlength{\parindent}{1em}
+补充材料说明：数据与脚本见 GitHub 仓库（Ying, 2026），含 \texttt{ground\_truth.txt}（147 真值）、\texttt{samples.txt}（1054 OCR）、\texttt{simulate\_modelJ.py}、\texttt{analyze\_ground\_truth.py} 等；完整采集与复现流程见仓库 \texttt{README.md}。
+\par\endgroup
+
+\section*{ACKNOWLEDGEMENT / 致谢}
+感谢 Claude Code、Minimax M3、Deepseek V4~Flash 与 Deepseek V4.1~Flash 在数据整理、统计模拟、代码编写、图表绘制、语法与错别字纠正、排版方面提供的协助。
+
+感谢由 Ying 提供的 iPhone 13 作为被测试的机器。
+
+感谢那片被风吹走的树叶——它把作者吹进了这个选题。
+
+\section*{REFERENCES}
+\begingroup\small\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{3.5pt}
+\noindent\hangindent=1.5em\hangafter=1 Apple Inc. (n.d.). \textit{Double.random(in:)} [Swift Standard Library documentation]. Apple Developer Documentation. \url{https://developer.apple.com/documentation/swift/double/random(in:)-5o5ha}\par
+\noindent\hangindent=1.5em\hangafter=1 IEEE. (2019). \textit{IEEE 754-2019: IEEE standard for floating-point arithmetic}. \url{https://doi.org/10.1109/IEEESTD.2019.8766229}\par
+\noindent\hangindent=1.5em\hangafter=1 user2357112. (2020, April 25). \textit{Distribution of final digits of random numbers in Python} [Answer]. Stack Overflow. \url{https://stackoverflow.com/questions/61419952}\par
+\noindent\hangindent=1.5em\hangafter=1 Ying. (2026). \textit{iOS 计算器 RAND() 末位偏置研究：数据与脚本} [数据与代码仓库]. GitHub. \url{https://github.com/yaoying2012/IOS_RAND}\par
+\endgroup
+
+\newpage
+\section*{AI 使用声明 / AI USAGE STATEMENT}
+\begingroup\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{3.5pt}
+\textbf{（1）使用的工具}：Claude Code、Minimax M3、Deepseek V4~Flash、Deepseek V4.1~Flash（均以对话式编程助手形式使用）。\par
+\textbf{（2）使用环节}：数据整理与清洗（复制按键真值整理与去重、录屏 OCR 样本清洗）；统计计算（Wilson 置信区间、$z$ 检验、$\chi^2$ 拟合优度检验、分层统计）；仿真模拟（模型 J 与备选显示假设的蒙特卡洛模拟）；代码辅助（数据处理脚本、模型 J 的 Swift 示例代码）；可视化（图 1 绘制）；语法与错别字纠正；排版辅助（XeLaTeX 排版、表格与参考文献格式整理）。\par
+\textbf{（3）其他说明}：全部原始数据（147 个复制按键真值、1054 个录屏 OCR 样本）由 Ying 在 iPhone 13 上实际采集；文中统计数字已与 \texttt{data/ground\_truth\_stats.json} 及模拟输出核对；数据、脚本与修订记录见 GitHub 仓库（Ying, 2026），可按要求提供用于复核。\par
+我确认该此次投稿的该稿件主体内容（核心观点、论证链条、结论）由作者独立完成，不存在 AI 直出整稿。如被要求，我可提供创作证据用于复核（草稿、修订记录、数据、代码等）。\par
+我确定引用与数据已核验，且承诺已检查不存在 AI 大段落直出撰写、伪造引用、伪造数据的情况。\par
+\endgroup
+
+\end{document}

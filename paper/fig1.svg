@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="540.11pt" height="213.927031pt" viewBox="0 0 540.11 213.927031" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T16:26:47.497856</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 213.927031 
+L 540.11 213.927031 
+L 540.11 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.55 148.247031 
+L 285.077778 148.247031 
+L 285.077778 21.787031 
+L 39.55 21.787031 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 50.710354 148.247031 
+L 68.931339 148.247031 
+L 68.931339 148.247031 
+L 50.710354 148.247031 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 73.486585 148.247031 
+L 91.707571 148.247031 
+L 91.707571 124.683056 
+L 73.486585 124.683056 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #d62728; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 96.262817 148.247031 
+L 114.483802 148.247031 
+L 114.483802 85.409764 
+L 96.262817 85.409764 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 119.039049 148.247031 
+L 137.260034 148.247031 
+L 137.260034 81.482435 
+L 119.039049 81.482435 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 141.81528 148.247031 
+L 160.036266 148.247031 
+L 160.036266 38.281814 
+L 141.81528 38.281814 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 164.591512 148.247031 
+L 182.812497 148.247031 
+L 182.812497 73.627777 
+L 164.591512 73.627777 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 187.367744 148.247031 
+L 205.588729 148.247031 
+L 205.588729 81.482435 
+L 187.367744 81.482435 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 210.143975 148.247031 
+L 228.364961 148.247031 
+L 228.364961 65.773118 
+L 210.143975 65.773118 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 232.920207 148.247031 
+L 251.141193 148.247031 
+L 251.141193 93.264423 
+L 232.920207 93.264423 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #1f77b4; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 255.696439 148.247031 
+L 273.917424 148.247031 
+L 273.917424 112.901069 
+L 255.696439 112.901069 
+z
+" clip-path="url(#p4ba7bdb194)" style="fill: #d62728; opacity: 0.85; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m4767a92206" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4767a92206" x="59.820846" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="59.820846" y="163.206406" transform="rotate(-0 59.820846 163.206406)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m4767a92206" x="82.597078" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="82.597078" y="163.206406" transform="rotate(-0 82.597078 163.206406)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m4767a92206" x="105.37331" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="105.37331" y="163.206406" transform="rotate(-0 105.37331 163.206406)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m4767a92206" x="128.149541" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="128.149541" y="163.206406" transform="rotate(-0 128.149541 163.206406)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m4767a92206" x="150.925773" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="150.925773" y="163.206406" transform="rotate(-0 150.925773 163.206406)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m4767a92206" x="173.702005" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="173.702005" y="163.206406" transform="rotate(-0 173.702005 163.206406)">5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m4767a92206" x="196.478236" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="196.478236" y="163.206406" transform="rotate(-0 196.478236 163.206406)">6</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m4767a92206" x="219.254468" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="219.254468" y="163.206406" transform="rotate(-0 219.254468 163.206406)">7</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m4767a92206" x="242.0307" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="242.0307" y="163.206406" transform="rotate(-0 242.0307 163.206406)">8</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m4767a92206" x="264.806932" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="264.806932" y="163.206406" transform="rotate(-0 264.806932 163.206406)">9</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="162.313889" y="177.456406" transform="rotate(-0 162.313889 177.456406)">末位数字</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="mf9421dbfe0" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="39.55" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="32.55" y="152.226719" transform="rotate(-0 32.55 152.226719)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="39.55" y="108.973739" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="32.55" y="112.953427" transform="rotate(-0 32.55 112.953427)">10</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="39.55" y="69.700447" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="32.55" y="73.680135" transform="rotate(-0 32.55 73.680135)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="39.55" y="30.427155" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="32.55" y="34.406843" transform="rotate(-0 32.55 34.406843)">30</text>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="15.159375" y="85.017031" transform="rotate(-90 15.159375 85.017031)">频数（n = 147）</text>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 39.55 84.100654 
+L 285.077778 84.100654 
+" clip-path="url(#p4ba7bdb194)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.2"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 39.55 148.247031 
+L 39.55 21.787031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 285.077778 148.247031 
+L 285.077778 21.787031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 39.55 148.247031 
+L 285.077778 148.247031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 39.55 21.787031 
+L 285.077778 21.787031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; fill: #808080" transform="translate(51.052603 71.812822)">均匀期望</text>
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; fill: #808080" transform="translate(67.508853 81.286322)">16.3</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="82.597078" y="121.279624" transform="rotate(-0 82.597078 121.279624)">6</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="105.37331" y="82.006332" transform="rotate(-0 105.37331 82.006332)">16</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="128.149541" y="78.079003" transform="rotate(-0 128.149541 78.079003)">17</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="150.925773" y="34.878382" transform="rotate(-0 150.925773 34.878382)">28</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="173.702005" y="70.224345" transform="rotate(-0 173.702005 70.224345)">19</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="196.478236" y="78.079003" transform="rotate(-0 196.478236 78.079003)">17</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="219.254468" y="62.369687" transform="rotate(-0 219.254468 62.369687)">21</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="242.0307" y="89.860991" transform="rotate(-0 242.0307 89.860991)">14</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="264.806932" y="109.497637" transform="rotate(-0 264.806932 109.497637)">9</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle; fill: #d62728" x="82.597078" y="108.973739" transform="rotate(-0 82.597078 108.973739)">凹陷</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle; fill: #d62728" x="264.806932" y="97.191752" transform="rotate(-0 264.806932 97.191752)">凹陷</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle; fill: #d62728" x="59.820846" y="141.701736" transform="rotate(-0 59.820846 141.701736)">0 次</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="162.313889" y="15.787031" transform="rotate(-0 162.313889 15.787031)">(a) 全体末位分布</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_17">
+    <path d="M 336.487778 148.247031 
+L 532.91 148.247031 
+L 532.91 21.787031 
+L 336.487778 21.787031 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 346.625699 148.247031 
+L 363.099821 148.247031 
+L 363.099821 115.955285 
+L 346.625699 115.955285 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 409.987706 148.247031 
+L 426.461828 148.247031 
+L 426.461828 134.635887 
+L 409.987706 134.635887 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 473.349713 148.247031 
+L 489.823835 148.247031 
+L 489.823835 87.969105 
+L 473.349713 87.969105 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 363.099821 148.247031 
+L 379.573943 148.247031 
+L 379.573943 77.922784 
+L 363.099821 77.922784 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: url(#h0cb0c8a3e1); stroke: #808080; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 426.461828 148.247031 
+L 442.93595 148.247031 
+L 442.93595 77.922784 
+L 426.461828 77.922784 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: url(#h0cb0c8a3e1); stroke: #808080; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 489.823835 148.247031 
+L 506.297957 148.247031 
+L 506.297957 77.922784 
+L 489.823835 77.922784 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: url(#h0cb0c8a3e1); stroke: #808080; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 379.573943 148.247031 
+L 396.048065 148.247031 
+L 396.048065 122.297384 
+L 379.573943 122.297384 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: #d62728; opacity: 0.7"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 442.93595 148.247031 
+L 459.410072 148.247031 
+L 459.410072 137.487421 
+L 442.93595 137.487421 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: #d62728; opacity: 0.7"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 506.297957 148.247031 
+L 522.772079 148.247031 
+L 522.772079 77.993109 
+L 506.297957 77.993109 
+z
+" clip-path="url(#pc3ae64eca2)" style="fill: #d62728; opacity: 0.7"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_11">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m4767a92206" x="371.336882" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 8.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif" transform="translate(362.836882 162.0125)">全体</text>
+      <text style="font-size: 8.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif" transform="translate(356.436647 172.078094)">(n=147)</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m4767a92206" x="434.698889" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 8.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif" transform="translate(418.637873 162.0125)">8 位小数</text>
+      <text style="font-size: 8.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif" transform="translate(422.157405 172.078094)">(n=93)</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m4767a92206" x="498.060896" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 8.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif" transform="translate(481.99988 162.0125)">7 位小数</text>
+      <text style="font-size: 8.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif" transform="translate(485.519412 172.078094)">(n=42)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="336.487778" y="148.247031" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="329.487778" y="152.226719" transform="rotate(-0 329.487778 152.226719)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="336.487778" y="116.60112" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="329.487778" y="120.580808" transform="rotate(-0 329.487778 120.580808)">0.1</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="336.487778" y="84.955209" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="329.487778" y="88.934897" transform="rotate(-0 329.487778 88.934897)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mf9421dbfe0" x="336.487778" y="53.309298" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: end" x="329.487778" y="57.288985" transform="rotate(-0 329.487778 57.288985)">0.3</text>
+     </g>
+    </g>
+    <g id="text_38">
+     <text style="font-size: 10px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="309.317465" y="85.017031" transform="rotate(-90 309.317465 85.017031)">末位为 1 或 9 的比例</text>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 354.86276 128.367806 
+L 354.86276 97.128282 
+" clip-path="url(#pc3ae64eca2)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 418.224767 142.91433 
+L 418.224767 114.884141 
+" clip-path="url(#pc3ae64eca2)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+    <path d="M 481.586774 116.658057 
+L 481.586774 42.863698 
+" clip-path="url(#pc3ae64eca2)" style="fill: none; stroke: #000000; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_23">
+    <defs>
+     <path id="med7b9b93f8" d="M 3 0 
+L -3 -0 
+" style="stroke: #000000"/>
+    </defs>
+    <g clip-path="url(#pc3ae64eca2)">
+     <use xlink:href="#med7b9b93f8" x="354.86276" y="128.367806" style="stroke: #000000"/>
+     <use xlink:href="#med7b9b93f8" x="418.224767" y="142.91433" style="stroke: #000000"/>
+     <use xlink:href="#med7b9b93f8" x="481.586774" y="116.658057" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#pc3ae64eca2)">
+     <use xlink:href="#med7b9b93f8" x="354.86276" y="97.128282" style="stroke: #000000"/>
+     <use xlink:href="#med7b9b93f8" x="418.224767" y="114.884141" style="stroke: #000000"/>
+     <use xlink:href="#med7b9b93f8" x="481.586774" y="42.863698" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="patch_27">
+    <path d="M 336.487778 148.247031 
+L 336.487778 21.787031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 532.91 148.247031 
+L 532.91 21.787031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 336.487778 148.247031 
+L 532.91 148.247031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 336.487778 21.787031 
+L 532.91 21.787031 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: middle" x="434.698889" y="15.787031" transform="rotate(-0 434.698889 15.787031)">(b) 末位 1/9 比例：观测 vs 假设</text>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="patch_31">
+    <path d="M 137.65375 201.694531 
+L 153.65375 201.694531 
+L 153.65375 196.094531 
+L 137.65375 196.094531 
+z
+" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: start" x="160.05375" y="201.694531" transform="rotate(-0 160.05375 201.694531)">观测（95% CI）</text>
+   </g>
+   <g id="patch_32">
+    <path d="M 233.54125 201.694531 
+L 249.54125 201.694531 
+L 249.54125 196.094531 
+L 233.54125 196.094531 
+z
+" style="fill: url(#h0cb0c8a3e1); stroke: #808080; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: start" x="255.94125" y="201.694531" transform="rotate(-0 255.94125 201.694531)">均匀 1-9（22.2%）</text>
+   </g>
+   <g id="patch_33">
+    <path d="M 340.30125 201.694531 
+L 356.30125 201.694531 
+L 356.30125 196.094531 
+L 340.30125 196.094531 
+z
+" style="fill: #d62728; opacity: 0.7"/>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8px; font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Songti SC', 'Arial Unicode MS', sans-serif; text-anchor: start" x="362.70125" y="201.694531" transform="rotate(-0 362.70125 201.694531)">模型 J 预测</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4ba7bdb194">
+   <rect x="39.55" y="21.787031" width="245.527778" height="126.46"/>
+  </clipPath>
+  <clipPath id="pc3ae64eca2">
+   <rect x="336.487778" y="21.787031" width="196.422222" height="126.46"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h0cb0c8a3e1" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="none"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+M -36 36 
+L 36 108 
+M -30 30 
+L 42 102 
+M -24 24 
+L 48 96 
+M -18 18 
+L 54 90 
+M -12 12 
+L 60 84 
+M -6 6 
+L 66 78 
+M 0 0 
+L 72 72 
+M 6 -6 
+L 78 66 
+M 12 -12 
+L 84 60 
+M 18 -18 
+L 90 54 
+M 24 -24 
+L 96 48 
+M 30 -30 
+L 102 42 
+M 36 -36 
+L 108 36 
+" style="fill: #808080; stroke: #808080; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

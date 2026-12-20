@@ -1,0 +1,24 @@
+# 大体积原始视频，不入库
+data/*.mov
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本地机器设置
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# 大体积原始模板目录（article/ 已有干净副本）
+SHIT-中文LaTeX模版（请用XeLaTeX编译）/
+
+# TeX 编译产物
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
